@@ -1,0 +1,8 @@
+Fix,What changed,Files,Tested,Status
+Characters come first,"Next to a character or station, the button always goes to them. “Help [name]” only appears away from stations.",public/social.js,Syntax only,Needs pilot
+Hands come down sooner,"A raised hand drops when the child starts a different job, or after 90 seconds (was 3 minutes).",public/robo-jobs.js,Syntax only,Needs pilot
+No kicking classmates out,A second device can’t take a name a child is actively using; that child picks again. The same tablet reconnecting still gets back in.,"src/index.js, public/tn-live-game.js",Syntax only,Needs pilot
+Fewer interruptions,Hand alerts only go to children in the same house. A received hint is read aloud only when no character is speaking.,"public/social.js, public/robo-jobs.js",Syntax only,Needs pilot
+“Meet at the tower” waits,Waits until the child finishes their conversation.,public/tn-live-game.js,Syntax only,Needs pilot
+Teacher pages locked to own site,Other websites can no longer read teacher routes.,src/index.js,Server check passed,Ready to deploy
+Room-code lookups limited,Max 300 lookups per minute per address. A Cloudflare rate-limit rule would make it firmer.,src/index.js,Server check passed,Ready to deploy
