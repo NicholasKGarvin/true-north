@@ -1,6 +1,5 @@
 {
   "routes": [
-    { "src": "^/docs(?:/.*)?$", "status": 404 },
-    { "handle": "filesystem" }
+    { "src": "^/docs(?:/.*)?$", "status": 404, "dest": "/does-not-exist" }
   ]
 }
