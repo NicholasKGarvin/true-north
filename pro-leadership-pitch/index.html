@@ -1,0 +1,134 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>True North Pro — Leadership Pitch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,400&family=Jost:wght@300;400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--paper:#FFFFFF;--panel2:#F2F3F6;--ink:#23272F;--ink2:#555B66;--ink3:#8A909B;--rule:#CFD3DA;--red:#D2342C;--gold:#C9A24A;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost","Segoe UI",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html,body{height:100%;margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 var(--sans)}
+.deck{height:100%;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;gap:14px;padding:14px max(20px,calc(50% - 520px));border-bottom:1px solid var(--rule);padding-top:calc(14px + env(safe-area-inset-top,0px))}
+.bar b{font:500 14px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.dots{display:flex;gap:6px;margin-left:auto}
+.dots i{width:20px;height:3px;background:var(--rule)}
+.dots i.on{background:var(--red)}
+.stage{flex:1;overflow:auto;display:flex;align-items:center;justify-content:center;padding:20px}
+.slide{display:none;width:min(1040px,100%);padding:20px}
+.slide.on{display:block;animation:rise .5s both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.kick{font:500 13px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+h1{font:300 clamp(30px,4.6vw,54px)/1.15 var(--sans);margin:0 0 16px;max-width:20ch}
+.lede{font:400 22px/1.4 var(--serif);font-style:italic;color:var(--ink2);max-width:56ch}
+.num{font:500 90px/1 var(--serif);color:var(--ink);border-bottom:5px solid var(--gold);display:inline-block;padding-bottom:6px;margin-bottom:18px}
+ul.pts{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px;max-width:64ch}
+ul.pts li{padding-left:20px;position:relative;font-size:18px;line-height:1.45}
+ul.pts li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:3px;background:var(--red)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:26px}
+.card{border:1px solid var(--rule);padding:22px 24px;background:#fff}
+.card b{display:block;font:500 20px var(--sans);margin-bottom:8px}
+.card span{font:500 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.card p{color:var(--ink2);font-size:15.5px;margin-top:8px}
+.phase{display:flex;gap:20px;border-top:1px solid var(--rule);padding:18px 0}
+.phase b{font:500 13px var(--sans);color:var(--red);letter-spacing:.06em;text-transform:uppercase;width:150px;flex:none}
+.phase p{margin:0;font-size:17px;color:var(--ink2)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px max(20px,calc(50% - 520px));border-top:1px solid var(--rule)}
+.btn{font:500 14px var(--sans);background:var(--ink);color:#fff;border:1px solid var(--ink);padding:11px 18px;border-radius:2px}
+.btn:disabled{opacity:.3}
+.btn.ghost{background:transparent;color:var(--ink)}
+@media(max-width:640px){.phase{flex-direction:column;gap:4px}.phase b{width:auto}}
+</style></head><body>
+<div class="deck">
+ <div class="bar"><b>True North Pro</b><div class="dots" id="dots"></div></div>
+ <div class="stage" id="stage">
+
+  <section class="slide">
+    <div class="kick">The Living Playbook</div>
+    <h1>Your staff already have questions about AI.</h1>
+    <p class="lede">Give them somewhere to work those questions out — before a worried parent, a board meeting, or a headline does it for them.</p>
+  </section>
+
+  <section class="slide">
+    <div class="kick">Why now</div>
+    <h1>Right now, our AI approach is a memo. Not a practice.</h1>
+    <ul class="pts">
+      <li>Staff get a one-off workshop, then are on their own when it actually gets hard.</li>
+      <li>The hard part was never the tool — it's the worried parent, the skeptical colleague, the "why now" from the board.</li>
+      <li>We're guessing at readiness across the building instead of measuring it.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kick">What it is</div>
+    <h1>A living playbook, not a manual.</h1>
+    <p class="lede">True North Pro turns the book into practice, on two paths that share one mission.</p>
+    <div class="cards">
+      <div class="card"><span>Practitioner</span><b>For teachers &amp; coaches</b><p>The AGENCY framework and PROMPT, worked through at the classroom level.</p></div>
+      <div class="card"><span>Leadership</span><b>For principals &amp; boards</b><p>Mission, RISE readiness, and the roadmap, worked through at the school level.</p></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kick">What's inside</div>
+    <h1>Three ways staff actually build the skill.</h1>
+    <div class="cards">
+      <div class="card"><b>Hot Seat</b><p>Rehearse the hard conversation — the worried parent, the skeptical veteran, the defensive student — before you're actually in it.</p></div>
+      <div class="card"><b>RISE Readiness Audit</b><p>Twenty concrete factors, four pillars, one 90-day sprint. Readiness gets measured, not assumed.</p></div>
+      <div class="card"><b>Talk It</b><p>A ready-to-run staff session — agenda, timer, prompts — so this becomes the team's habit, not one person's project.</p></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kick">Why it works</div>
+    <h1>Built the way we ask teachers to teach.</h1>
+    <ul class="pts">
+      <li><b>Practice before principle</b> — staff rehearse the hard conversation, they don't just read about it.</li>
+      <li><b>Diagnosis before prescription</b> — RISE finds the actual weak pillar before we spend a training budget on the wrong one.</li>
+      <li><b>Matched to the book already on our shelf</b> — same framework, same language, nothing new to teach on top.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kick">Rollout</div>
+    <h1>Three phases, ninety days.</h1>
+    <div class="phase"><b>Weeks 1–2</b><p>Leadership completes RISE and one Hot Seat scenario; sets the 90-day sprint.</p></div>
+    <div class="phase"><b>Weeks 3–6</b><p>Staff onboarding on the Practitioner path — one chapter every two weeks.</p></div>
+    <div class="phase"><b>Ongoing</b><p>One Talk It staff session per month, tied directly to the sprint.</p></div>
+  </section>
+
+  <section class="slide">
+    <div class="kick">The ask</div>
+    <h1>What I need from this room.</h1>
+    <ul class="pts">
+      <li>Approve staff access before the start of the rollout window.</li>
+      <li>Thirty minutes at a staff meeting to introduce it properly.</li>
+      <li>One volunteer per team as a point person for the first sprint.</li>
+    </ul>
+  </section>
+
+ </div>
+ <div class="nav">
+   <button class="btn ghost" id="prev">← Back</button>
+   <button class="btn" id="next">Next →</button>
+ </div>
+</div>
+<script>
+const slides=[...document.querySelectorAll('.slide')];
+const dotsEl=document.getElementById('dots');
+slides.forEach((_,i)=>{const d=document.createElement('i');dotsEl.appendChild(d)});
+let i=0;
+function show(n){
+  i=Math.max(0,Math.min(slides.length-1,n));
+  slides.forEach((s,idx)=>s.classList.toggle('on',idx===i));
+  [...dotsEl.children].forEach((d,idx)=>d.classList.toggle('on',idx===i));
+  document.getElementById('prev').disabled=i===0;
+  document.getElementById('next').textContent=i===slides.length-1?'Done':'Next →';
+  document.getElementById('stage').scrollTop=0;
+}
+document.getElementById('prev').onclick=()=>show(i-1);
+document.getElementById('next').onclick=()=>{ if(i<slides.length-1) show(i+1); };
+document.addEventListener('keydown',e=>{ if(e.key==='ArrowRight') show(i+1); if(e.key==='ArrowLeft') show(i-1); });
+show(0);
+</script>
+</body></html>

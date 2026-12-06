@@ -1,0 +1,133 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>True North Academy — Leadership Pitch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,400&family=Jost:wght@300;400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--paper:#FFFFFF;--panel2:#F2F3F6;--ink:#23272F;--ink2:#555B66;--ink3:#8A909B;--rule:#CFD3DA;--red:#D2342C;--gold:#C9A24A;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost","Segoe UI",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html,body{height:100%;margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 var(--sans)}
+.deck{height:100%;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;gap:14px;padding:14px max(20px,calc(50% - 520px));border-bottom:1px solid var(--rule);padding-top:calc(14px + env(safe-area-inset-top,0px))}
+.bar b{font:500 14px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.dots{display:flex;gap:6px;margin-left:auto}
+.dots i{width:20px;height:3px;background:var(--rule)}
+.dots i.on{background:var(--red)}
+.stage{flex:1;overflow:auto;display:flex;align-items:center;justify-content:center;padding:20px}
+.slide{display:none;width:min(1040px,100%);padding:20px}
+.slide.on{display:block;animation:rise .5s both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.kick{font:500 13px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+h1{font:300 clamp(30px,4.6vw,54px)/1.15 var(--sans);margin:0 0 16px;max-width:22ch}
+.lede{font:400 22px/1.4 var(--serif);font-style:italic;color:var(--ink2);max-width:56ch}
+ul.pts{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px;max-width:64ch}
+ul.pts li{padding-left:20px;position:relative;font-size:18px;line-height:1.45}
+ul.pts li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:3px;background:var(--red)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:26px}
+.card{border:1px solid var(--rule);padding:22px 24px;background:#fff}
+.card span{font:500 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.card b{display:block;font:500 20px var(--sans);margin:8px 0}
+.card p{color:var(--ink2);font-size:15.5px;margin-top:8px}
+.phase{display:flex;gap:20px;border-top:1px solid var(--rule);padding:18px 0}
+.phase b{font:500 13px var(--sans);color:var(--red);letter-spacing:.06em;text-transform:uppercase;width:150px;flex:none}
+.phase p{margin:0;font-size:17px;color:var(--ink2)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px max(20px,calc(50% - 520px));border-top:1px solid var(--rule)}
+.btn{font:500 14px var(--sans);background:var(--ink);color:#fff;border:1px solid var(--ink);padding:11px 18px;border-radius:2px}
+.btn:disabled{opacity:.3}
+.btn.ghost{background:transparent;color:var(--ink)}
+@media(max-width:640px){.phase{flex-direction:column;gap:4px}.phase b{width:auto}}
+</style></head><body>
+<div class="deck">
+ <div class="bar"><b>True North Academy</b><div class="dots" id="dots"></div></div>
+ <div class="stage" id="stage">
+
+  <section class="slide">
+    <div class="kick">The Student Path</div>
+    <h1>Your students are already using AI.</h1>
+    <p class="lede">Teach them to do it well — with the same PROMPT framework already guiding your staff, built into a game for grades 2 through 5.</p>
+  </section>
+
+  <section class="slide">
+    <div class="kick">Why now</div>
+    <h1>AI habits are forming in your classrooms right now, guided or not.</h1>
+    <ul class="pts">
+      <li>Students already ask AI for homework help, stories, and art — usually with no framework for doing it well.</li>
+      <li>A single digital-citizenship unit introduces a topic once. It doesn't build a habit.</li>
+      <li>Without practice, "don't just copy the answer" stays a rule kids ignore, not a skill they own.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kick">What it is</div>
+    <h1>A game built to be played, not lectured.</h1>
+    <p class="lede">Two age bands, one framework — PROMPT — taught through real scenarios instead of a worksheet.</p>
+    <div class="cards">
+      <div class="card"><span>Grades 2\u20133</span><b>Shorter, guided missions</b><p>Read-aloud support and tile-based briefs — no typing required.</p></div>
+      <div class="card"><span>Grades 4\u20135</span><b>Fuller scenarios</b><p>Written briefs and a real AI comparison in the Prompt Workshop.</p></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kick">What's inside</div>
+    <h1>Three things that make this more than a quiz.</h1>
+    <div class="cards">
+      <div class="card"><b>Prompt Workshop</b><p>Students build a real brief piece by piece, then see the same AI answer their weak prompt and their built prompt side by side.</p></div>
+      <div class="card"><b>Learning &amp; Class Reports</b><p>A private, checksum-verified code — no login, no student data stored anywhere — shows exactly which PROMPT skill a student or class needs re-taught.</p></div>
+      <div class="card"><b>Real-life talk</b><p>Students teach one PROMPT idea to a grown-up and bring back what was said — practice that leaves the screen.</p></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kick">Why it works</div>
+    <h1>Proof of learning, without a privacy tradeoff.</h1>
+    <ul class="pts">
+      <li><b>Practice before principle</b> — students build and test a real brief, they don't just choose from options.</li>
+      <li><b>Proof without a tradeoff</b> — individualized data with zero backend, zero login, zero stored student PII.</li>
+      <li><b>Matched to the mission guiding your staff</b> — the same PROMPT framework as the True North Pro training your teachers already use.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kick">Rollout</div>
+    <h1>Three phases, one grading period.</h1>
+    <div class="phase"><b>Weeks 1\u20132</b><p>Teachers preview the game and pick each class's grade band.</p></div>
+    <div class="phase"><b>Weeks 3\u20136</b><p>Students play through their path at their own pace, one scenario at a time.</p></div>
+    <div class="phase"><b>Ongoing</b><p>Teachers paste report codes into the Class Report each grading period to flag who needs a re-teach.</p></div>
+  </section>
+
+  <section class="slide">
+    <div class="kick">The ask</div>
+    <h1>What I need from this room.</h1>
+    <ul class="pts">
+      <li>Approve student access on our existing devices before the rollout window.</li>
+      <li>Ten minutes at a staff meeting so teachers know how to read the Class Report.</li>
+      <li>One grade-level team to pilot first and share what they find.</li>
+    </ul>
+  </section>
+
+ </div>
+ <div class="nav">
+   <button class="btn ghost" id="prev">← Back</button>
+   <button class="btn" id="next">Next →</button>
+ </div>
+</div>
+<script>
+const slides=[...document.querySelectorAll('.slide')];
+const dotsEl=document.getElementById('dots');
+slides.forEach((_,i)=>{const d=document.createElement('i');dotsEl.appendChild(d)});
+let i=0;
+function show(n){
+  i=Math.max(0,Math.min(slides.length-1,n));
+  slides.forEach((s,idx)=>s.classList.toggle('on',idx===i));
+  [...dotsEl.children].forEach((d,idx)=>d.classList.toggle('on',idx===i));
+  document.getElementById('prev').disabled=i===0;
+  document.getElementById('next').textContent=i===slides.length-1?'Done':'Next →';
+  document.getElementById('stage').scrollTop=0;
+}
+document.getElementById('prev').onclick=()=>show(i-1);
+document.getElementById('next').onclick=()=>{ if(i<slides.length-1) show(i+1); };
+document.addEventListener('keydown',e=>{ if(e.key==='ArrowRight') show(i+1); if(e.key==='ArrowLeft') show(i-1); });
+show(0);
+</script>
+</body></html>
