@@ -1,0 +1,79 @@
+{
+  "title": "Chapter 01 · We Have Been Here Before",
+  "subtitle": "Industry innovates, education follows",
+  "book": {
+    "title": "Designing for AGENCY",
+    "part": "Part I · The Unchanging Landscape",
+    "chapter": 1,
+    "chapter_title": "We Have Been Here Before",
+    "reader_path": "Both paths",
+    "sections": [
+      "Chapter 1 key idea: the initial fear is a defense of a pedagogical value",
+      "Four phases of adoption (resistance, early experimentation, literacy development, integration)",
+      "The Sisyphean Cycle of Technology Panics",
+      "The Pioneer Mindset",
+      "R&D Slow Release"
+    ],
+    "sections_note": "Taken from the book references inside this playbook (key idea, idea panels, scenario debriefs). Please confirm against the book's own headings."
+  },
+  "entry_point": {
+    "file": "living-playbook/index.html",
+    "note": "One page holds all three playbooks. There is no deep link: the reader picks a path, then opens this chapter from the chapter list."
+  },
+  "playbook_steps": {
+    "Live it": "Film “The Red Flag” (about 3 min, narrated), the script as text, idea panel “Three ideas to carry”, and the key-idea quote",
+    "Reflect": "Two inquiry prompts (personal and team), with an optional AI follow-up question from Glowie",
+    "Call it": {
+      "scenarios": {
+        "prac": [
+          "The ban memo (c1p)",
+          "The calculator argument (c1p2)"
+        ],
+        "lead": [
+          "The Red Flag policy (c1l)",
+          "Every panic has a history (c1l2)"
+        ]
+      },
+      "hot_seat_role_plays": [
+        "The colleague who says it’s a fad (fad)",
+        "The parent who wants AI banned (ban)"
+      ]
+    },
+    "Do it": "Value Under Threat Protocol (about 20 min), with optional AI coaching",
+    "Keep it": "The reader's finished artifact: copy, or download as .html or .md",
+    "Talk it": "A 45-minute team session with an agenda"
+  },
+  "bundled_assets": {
+    "images": [
+      "img/b193.webp",
+      "img/b131.webp",
+      "img/b298.webp",
+      "img/b386.webp",
+      "img/b905.webp",
+      "img/glowie.webp"
+    ],
+    "narration_audio": [
+      "aud/c1_open.mp3",
+      "aud/c1_machine.mp3",
+      "aud/c1_afraid.mp3",
+      "aud/c1_flag.mp3",
+      "aud/c1_limit.mp3",
+      "aud/c1_overtake.mp3",
+      "aud/c1_europe.mp3",
+      "aud/c1_beat.mp3",
+      "aud/c1_today.mp3",
+      "aud/c1_value.mp3",
+      "aud/c1_end.mp3"
+    ],
+    "narration_durations": "FILM_DUR inside index.html (copy in aud/dur.json)"
+  },
+  "narration_script": "living-playbook/playbooks/ch01-we-have-been-here-before/narration.md",
+  "loads_from_outside": [
+    "Google Fonts: fonts.googleapis.com stylesheet (Cormorant Garamond, Jost, Source Sans 3) and font files from fonts.gstatic.com",
+    "Claude artifact runtime, if present: window.claude.use(\"sample\") for Glowie's AI feedback and the hot-seat role-plays, and window.claude.use(\"downloads\") for the Keep it downloads. Without it the page falls back to built-in guidance and copy-as-text.",
+    "Browser localStorage, key \"tn-pro-v2\", for the reader's progress and answers (stays in the browser)"
+  ],
+  "not_used_by_this_build": [
+    "voice/heart/index.json (left over from an earlier version; index.html never loads it)"
+  ]
+}

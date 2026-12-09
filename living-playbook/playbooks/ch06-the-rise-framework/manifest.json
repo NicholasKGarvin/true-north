@@ -1,0 +1,97 @@
+{
+  "title": "Chapter 06 · The RISE Framework",
+  "subtitle": "An architectural blueprint for change",
+  "book": {
+    "title": "Designing for AGENCY",
+    "part": "Part II · Institutional Agency: Charting the Course",
+    "chapter": 6,
+    "chapter_title": "The RISE Framework",
+    "reader_path": "Leadership path",
+    "sections": [
+      "Chapter 6 key idea: governance must be software, not stone",
+      "RISE · Readiness",
+      "RISE · Implementation Ability",
+      "RISE · Strategic Alignment",
+      "RISE · Ethical Foundation"
+    ],
+    "sections_note": "Taken from the book references inside this playbook (key idea, idea panels, scenario debriefs). Please confirm against the book's own headings."
+  },
+  "entry_point": {
+    "file": "living-playbook/index.html",
+    "note": "One page holds all three playbooks. There is no deep link: the reader picks a path, then opens this chapter from the chapter list."
+  },
+  "playbook_steps": {
+    "Live it": "Film “The Billion-Dollar Bridge to Nowhere” (about 3 min, narrated), the script as text, idea panel “The four pillars”, and the key-idea quote",
+    "Reflect": "Two inquiry prompts (personal and team), with an optional AI follow-up question from Glowie",
+    "Call it": {
+      "scenarios": {
+        "lead": [
+          "The fifth initiative (l0)",
+          "The WhatsApp storm (n0)",
+          "The star who ran ahead (n1)",
+          "One slideshow and a login (l1)",
+          "Left behind in Grade 2 (n2)",
+          "The white space (n3)",
+          "The shiny new app (l2)",
+          "The evaluation visit (n4)",
+          "Budget season (n5)",
+          "The deepfake (l3)",
+          "The free tool everyone loves (n6)",
+          "The dividend audit (n7)"
+        ]
+      },
+      "hot_seat_role_plays": [
+        "The board chair asking about liability (board)",
+        "The vendor with a free offer (vendor)"
+      ]
+    },
+    "Do it": "RISE Readiness Self-Assessment (about 25 min), with optional AI coaching",
+    "Keep it": "The reader's finished artifact: copy, or download as .html or .md",
+    "Talk it": "A 45-minute team session with an agenda"
+  },
+  "bundled_assets": {
+    "images": [
+      "img/b437.webp",
+      "img/b131.webp",
+      "img/b289.webp",
+      "img/b298.webp",
+      "img/b339.webp",
+      "img/b345.webp",
+      "img/b386.webp",
+      "img/b388.webp",
+      "img/b464.webp",
+      "img/b540.webp",
+      "img/b723.webp",
+      "img/b905.webp",
+      "img/b907.webp",
+      "img/glowie.webp"
+    ],
+    "narration_audio": [
+      "aud/c6_open.mp3",
+      "aud/c6_promise.mp3",
+      "aud/c6_price.mp3",
+      "aud/c6_arrive.mp3",
+      "aud/c6_collapse.mp3",
+      "aud/c6_headlines.mp3",
+      "aud/c6_dark.mp3",
+      "aud/c6_tool.mp3",
+      "aud/c6_r.mp3",
+      "aud/c6_i.mp3",
+      "aud/c6_s.mp3",
+      "aud/c6_e.mp3",
+      "aud/c6_cross.mp3",
+      "aud/c6_software.mp3",
+      "aud/c6_end.mp3"
+    ],
+    "narration_durations": "FILM_DUR inside index.html (copy in aud/dur.json)"
+  },
+  "narration_script": "living-playbook/playbooks/ch06-the-rise-framework/narration.md",
+  "loads_from_outside": [
+    "Google Fonts: fonts.googleapis.com stylesheet (Cormorant Garamond, Jost, Source Sans 3) and font files from fonts.gstatic.com",
+    "Claude artifact runtime, if present: window.claude.use(\"sample\") for Glowie's AI feedback and the hot-seat role-plays, and window.claude.use(\"downloads\") for the Keep it downloads. Without it the page falls back to built-in guidance and copy-as-text.",
+    "Browser localStorage, key \"tn-pro-v2\", for the reader's progress and answers (stays in the browser)"
+  ],
+  "not_used_by_this_build": [
+    "voice/heart/index.json (left over from an earlier version; index.html never loads it)"
+  ]
+}

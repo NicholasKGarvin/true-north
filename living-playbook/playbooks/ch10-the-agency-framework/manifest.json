@@ -1,0 +1,85 @@
+{
+  "title": "Chapter 10 · The AGENCY Framework",
+  "subtitle": "A blueprint for empowering learners",
+  "book": {
+    "title": "Designing for AGENCY",
+    "part": "Part III · The Practitioner Playbook: The Agentic Shift",
+    "chapter": 10,
+    "chapter_title": "The AGENCY Framework",
+    "reader_path": "Practitioner path",
+    "sections": [
+      "Chapter 10 key idea: AGENCY is a flywheel, not a checklist",
+      "Step 1 · Assess",
+      "Step 2 · Guide",
+      "Step 3 · Empower",
+      "Step 4 · Network",
+      "Step 5 · Critique",
+      "Step 6 · Your Voice"
+    ],
+    "sections_note": "Taken from the book references inside this playbook (key idea, idea panels, scenario debriefs). Please confirm against the book's own headings."
+  },
+  "entry_point": {
+    "file": "living-playbook/index.html",
+    "note": "One page holds all three playbooks. There is no deep link: the reader picks a path, then opens this chapter from the chapter list."
+  },
+  "playbook_steps": {
+    "Live it": "Film “The GPS Trap” (about 3 min, narrated), the script as text, idea panel “The six moves, as questions”, and the key-idea quote",
+    "Reflect": "Two inquiry prompts (personal and team), with an optional AI follow-up question from Glowie",
+    "Call it": {
+      "scenarios": {
+        "prac": [
+          "The frog report (t0)",
+          "Roaming in the chatbot (t1)",
+          "The vending machine (t2)",
+          "The quiet classroom (t3)",
+          "The octopus poster (t4)",
+          "Who made this? (t5)"
+        ]
+      },
+      "hot_seat_role_plays": [
+        "The student who handed in AI work (copied)",
+        "The essay flagged by an AI detector (flagged)"
+      ]
+    },
+    "Do it": "AGENCY Lesson Audit (about 25 min), with optional AI coaching",
+    "Keep it": "The reader's finished artifact: copy, or download as .html or .md",
+    "Talk it": "A 45-minute team session with an agenda"
+  },
+  "bundled_assets": {
+    "images": [
+      "img/b559.webp",
+      "img/b233.webp",
+      "img/b577.webp",
+      "img/b587.webp",
+      "img/b695.webp",
+      "img/b709.webp",
+      "img/b812.webp",
+      "img/glowie.webp"
+    ],
+    "narration_audio": [
+      "aud/c10_open.mp3",
+      "aud/c10_dot.mp3",
+      "aud/c10_arrive.mp3",
+      "aud/c10_back.mp3",
+      "aud/c10_dies.mp3",
+      "aud/c10_lost.mp3",
+      "aud/c10_trap.mp3",
+      "aud/c10_class.mp3",
+      "aud/c10_friction.mp3",
+      "aud/c10_climb.mp3",
+      "aud/c10_letters.mp3",
+      "aud/c10_wheel.mp3",
+      "aud/c10_end.mp3"
+    ],
+    "narration_durations": "FILM_DUR inside index.html (copy in aud/dur.json)"
+  },
+  "narration_script": "living-playbook/playbooks/ch10-the-agency-framework/narration.md",
+  "loads_from_outside": [
+    "Google Fonts: fonts.googleapis.com stylesheet (Cormorant Garamond, Jost, Source Sans 3) and font files from fonts.gstatic.com",
+    "Claude artifact runtime, if present: window.claude.use(\"sample\") for Glowie's AI feedback and the hot-seat role-plays, and window.claude.use(\"downloads\") for the Keep it downloads. Without it the page falls back to built-in guidance and copy-as-text.",
+    "Browser localStorage, key \"tn-pro-v2\", for the reader's progress and answers (stays in the browser)"
+  ],
+  "not_used_by_this_build": [
+    "voice/heart/index.json (left over from an earlier version; index.html never loads it)"
+  ]
+}
